@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Template Store",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Template Store"
+  },
+  "ui5AppDetails": {
+    "appId": "ztemplatestore"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3F8D94EB2DA2C83FA8F723F0DAF55B71DEDA8ECC_TM",
+    "semanticObject": "ztemplatestore",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3F8D94EB2DA2C83FA8F723F0DAF55B71DEDA8ECC_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Template Store",
+        "subtitle": "Upload your form"
+      }
+    }
+  ]
+}

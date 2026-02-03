@@ -1,0 +1,4 @@
+@EndUserText.label: 'service defination'
+define service ZUI_TEMP_STORE_TAB_O4 {
+  expose ZC_TEMP_STORE_TAB as ZC_TEMP_STORE_TAB;
+}

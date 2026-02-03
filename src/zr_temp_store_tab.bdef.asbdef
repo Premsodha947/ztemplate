@@ -1,0 +1,52 @@
+managed implementation in class ZBP_R_TEMP_STORE_TAB unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZR_TEMP_STORE_TAB
+persistent table ztemp_store_tab
+draft table ztemp_store_tabd
+etag master Lastchangedat
+lock master total etag Locallastchangedat
+authorization master ( global )
+
+{
+  field ( mandatory : create )
+  Formtemplate;
+
+  field ( readonly )
+  Createdat,
+  Createdby,
+  Locallastchangedat,
+  Lastchangedat,
+  Lastchangedby;
+
+  field ( readonly : update )
+  Formtemplate;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ztemp_store_tab
+    {
+      Formtemplate       = formtemplate;
+      Attachment         = attachment;
+      Xml                = xml;
+      Mimetype           = mimetype;
+      Filename           = filename;
+      Zschema            = zschema;
+      Note               = note;
+      Createdby          = createdby;
+      Createdat          = createdat;
+      Lastchangedby      = lastchangedby;
+      Lastchangedat      = lastchangedat;
+      Locallastchangedat = locallastchangedat;
+    }
+}

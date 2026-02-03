@@ -1,0 +1,96 @@
+@Metadata.layer: #CORE
+@UI: {
+  headerInfo: {
+    typeName: 'Template Store', 
+    typeNamePlural: 'Template Store'
+  }
+}
+annotate view ZC_TEMP_STORE_TAB with
+{
+  @UI.facet: [ {
+    id: 'idIdentification', 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'ZC_TEMP_STORE_TAB', 
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    importance: #MEDIUM, 
+    label: 'Formtemplate'
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Formtemplate'
+  } ]
+  Formtemplate;
+  
+  @UI.lineItem: [ {
+    position: 30 , 
+    importance: #MEDIUM, 
+    label: ''
+  } ]
+  @UI.identification: [ {
+    position: 30 , 
+    label: ''
+  } ]
+  Attachment;
+  
+//    @UI.lineItem: [ {
+//    position: 40 , 
+//    importance: #MEDIUM, 
+//    label: 'Mimetype'
+//  } ]
+//  @UI.identification: [ {
+//    position: 40 , 
+//    label: 'Mimetype'
+//  } ]
+//  mimetype;
+//  
+//  @UI.lineItem: [ {
+//    position: 50 , 
+//    importance: #MEDIUM, 
+//    label: 'Filename'
+//  } ]
+//  @UI.identification: [ {
+//    position: 50 , 
+//    label: 'Filename'
+//  } ]
+//  
+//  filename;
+  
+  @UI.lineItem: [ {
+    position: 30 , 
+    importance: #MEDIUM, 
+    label: ''
+  } ]
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'XML'
+  } ]
+  Xml;
+  
+  @UI.lineItem: [ {
+    position: 40 , 
+    importance: #MEDIUM, 
+    label: ''
+  } ]
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'schema'
+  } ]
+  Zschema;
+  
+  @UI.lineItem: [ {
+    position: 50 , 
+    importance: #MEDIUM, 
+    label: 'Note'
+  } ]
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Note'
+  } ]
+  Note;
+  
+  @UI.hidden: true
+  Lastchangedat;
+}
